@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Biblioteca Digital - Documentos</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+font-family:'Inter',sans-serif;
+}
+
+.card:hover{
+transform: translateY(-5px);
+transition:0.3s;
+}
+</style>
+
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- NAVBAR -->
+
+<nav class="bg-white shadow-sm border-b sticky top-0">
+<div class="max-w-7xl mx-auto px-4">
+
+<div class="flex justify-between items-center h-16">
+
+<div class="flex items-center gap-2">
+<i class="fas fa-folder-open text-indigo-600 text-2xl"></i>
+<span class="font-bold text-xl">Portal de Documentos</span>
+</div>
+
+</div>
+
+</div>
+</nav>
+
+<!-- HEADER -->
+
+<header class="bg-white border-b py-12">
+
+<div class="max-w-5xl mx-auto text-center px-4">
+
+<h1 class="text-4xl font-bold mb-4">
+Biblioteca Digital
+</h1>
+
+<p class="text-gray-600 text-lg">
+Acesse protocolos, manuais e planilhas institucionais de forma rápida e organizada.
+</p>
+
+</div>
+
+</header>
+
+<!-- CONTEÚDO -->
+
+<main class="max-w-7xl mx-auto px-4 py-12">
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<!-- PROTOCOLOS -->
+
+<div class="card bg-white rounded-xl shadow p-8 text-center">
+
+<div class="text-red-500 text-5xl mb-4">
+<i class="fas fa-file-medical"></i>
+</div>
+
+<h2 class="text-xl font-bold mb-2">
+Protocolos
+</h2>
+
+<p class="text-gray-500 mb-6">
+Protocolos institucionais e documentos oficiais utilizados na assistência e gestão hospitalar.
+</p>
+
+<a href="https://drive.google.com/drive/folders/1IKYYbI13k4CLADuIDsAhO674kYqvCZZ6?usp=drive_link" target="_blank"
+class="bg-red-500 text-white px-6 py-3 rounded-lg hover:bg-red-600 transition">
+Acessar Protocolos
+</a>
+
+</div>
+
+<!-- MANUAIS -->
+
+<div class="card bg-white rounded-xl shadow p-8 text-center">
+
+<div class="text-blue-500 text-5xl mb-4">
+<i class="fas fa-book"></i>
+</div>
+
+<h2 class="text-xl font-bold mb-2">
+Manuais
+</h2>
+
+<p class="text-gray-500 mb-6">
+Manuais operacionais e orientações técnicas para profissionais e colaboradores.
+</p>
+
+<a href="https://drive.google.com/drive/folders/1CxCTKg4fgLsfoWabWjTJQEWbx-3cVosZ?usp=drive_link" target="_blank"
+class="bg-blue-500 text-white px-6 py-3 rounded-lg hover:bg-blue-600 transition">
+Acessar Manuais
+</a>
+
+</div>
+
+<!-- PLANILHAS -->
+
+<div class="card bg-white rounded-xl shadow p-8 text-center">
+
+<div class="text-green-500 text-5xl mb-4">
+<i class="fas fa-table"></i>
+</div>
+
+<h2 class="text-xl font-bold mb-2">
+Planilhas
+</h2>
+
+<p class="text-gray-500 mb-6">
+Planilhas utilizadas para indicadores, controle de dados e monitoramento institucional.
+</p>
+
+<a href="https://drive.google.com/drive/folders/1mZwVsCmNlETG6GgVVOaJzqRcQ6j7D7zl?usp=drive_link" target="_blank"
+class="bg-green-500 text-white px-6 py-3 rounded-lg hover:bg-green-600 transition">
+Acessar Planilhas
+</a>
+
+</div>
+
+</div>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="mt-20 border-t py-8 text-center text-gray-500">
+
+<p>
+© 2026
+</p>
+
+</footer>
+
+</body>
+</html>
